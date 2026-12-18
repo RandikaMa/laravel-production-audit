@@ -31,6 +31,11 @@
     },
     "minimum-stability": "stable",
     "prefer-stable": true,
+    "config": {
+        "platform": {
+            "php": "8.2.0"
+        }
+    },
 
     "keywords": ["laravel", "audit", "production", "devops", "package"],
     "authors": [

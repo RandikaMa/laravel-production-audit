@@ -1,0 +1,47 @@
+{
+    "name": "randikama/laravel-production-audit",
+    "description": "Audit a Laravel application for production readiness.",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": "^8.2",
+        "illuminate/console": "^10.0|^11.0|^12.0",
+        "illuminate/support": "^10.0|^11.0|^12.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^8.0|^9.0|^10.0",
+        "phpunit/phpunit": "^10.0|^11.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Randika\\LaravelAudit\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Randika\\LaravelAudit\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Randika\\LaravelAudit\\AuditServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true,
+
+    "keywords": ["laravel", "audit", "production", "devops", "package"],
+    "authors": [
+        {
+            "name": "Randika Wimalawardhana",
+            "email": "wimalawardanar@gmail.com"
+        }
+    ],
+    "homepage": "https://github.com/RandikaMa/laravel-production-audit",
+    "support": {
+        "issues": "https://github.com/RandikaMa/laravel-production-audit/issues",
+        "source": "https://github.com/RandikaMa/laravel-production-audit"
+    }
+}

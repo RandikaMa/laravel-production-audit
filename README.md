@@ -1,6 +1,6 @@
 # laravel-production-audit
 
-[![Latest Version on Packagist](https://img.shields.io/packagist/v/randikama/laravel-audit.svg)](https://packagist.org/packages/randikama/laravel-audit)
+[![Latest Version on Packagist](https://img.shields.io/packagist/v/randikama/laravel-production-audit.svg)](https://packagist.org/packages/randikama/laravel-production-audit)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 Laravel has good tools for *running* in production — Horizon, Pulse, Telescope —
@@ -11,7 +11,7 @@ break silently after deploy.
 ## Install
 
 ```bash
-composer require randikama/laravel-audit
+composer require randikama/laravel-production-audit
 ```
 
 Requires PHP 8.2+ and Laravel 10, 11, or 12. The service provider is auto-discovered.
